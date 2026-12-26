@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "mama lui kr0nix",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "mama lui kr0nix",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "brokenSMP-oPTy.aternos.me:25724",
+    "port": 25724,
     "version": "",
     "try-creative": false
   },
